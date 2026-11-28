@@ -20,6 +20,7 @@
         <exclude name="Squiz.Commenting"/>
         <exclude name="Generic.Commenting"/>
         <exclude name="WordPress.Files.FileName.InvalidClassFileName"/>
+        <exclude name="WordPress.WP.CapitalPDangit"/>
     </rule>
     <rule ref="PHPCompatibilityWP"/>
 
